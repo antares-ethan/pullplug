@@ -1,0 +1,30 @@
+{
+  "name": "pullplug",
+  "version": "0.1.0",
+  "description": "Pull the plug. See what breaks. Local browser dependency outage tests.",
+  "license": "MIT",
+  "repository": "github:antares-ethan/pullplug",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pullplug": "dist/cli.js"
+  },
+  "files": [
+    "dist/*.js",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/cli.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3"
+  }
+}
