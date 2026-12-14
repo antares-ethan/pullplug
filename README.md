@@ -4,11 +4,11 @@
 
 Pullplug loads your page in a local Chromium browser, cuts off one observed external origin at a time and compares screenshots and control readiness. No cloud account, API key or network configuration.
 
-[中文快速开始](README.zh-CN.md) · [Full-size report screenshot](docs/report.png) · [Release & checksum](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0) · [CI](https://github.com/antares-ethan/pullplug/actions/workflows/ci.yml)
+**[Live Interactive Demo](https://antares-ethan.github.io/pullplug/)** · [中文快速开始](README.zh-CN.md) · [Full-size report screenshot](docs/report.png) · [Release & checksum](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0) · [CI](https://github.com/antares-ethan/pullplug/actions/workflows/ci.yml)
 
 ## Try the demo
 
-With **Node.js 22+** and Chrome, Edge or matching Playwright Chromium installed, run this in a writable folder.
+Preview a real report right in your browser with the **[Live Interactive Demo](https://antares-ethan.github.io/pullplug/)**, or generate one locally with **Node.js 22+** and Chrome, Edge or matching Playwright Chromium in a writable folder.
 
 ```sh
 npx --yes https://github.com/antares-ethan/pullplug/releases/download/v0.1.0/pullplug-0.1.0.tgz demo

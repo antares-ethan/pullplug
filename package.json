@@ -18,6 +18,7 @@
   "scripts": {
     "build": "tsc",
     "prepack": "npm run build",
+    "pages:build": "npm run build && node scripts/build-pages-demo.mjs",
     "test": "npm run build && node --test test/cli.test.mjs"
   },
   "dependencies": {

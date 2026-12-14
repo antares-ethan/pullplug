@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "visualThreshold": 0.1,
+  "settleMs": 350,
+  "timeoutMs": 15000,
+  "baseline": {
+    "origin": "http://127.0.0.1:55113",
+    "check": "ready",
+    "file": "baseline.png",
+    "hits": 0,
+    "suppressed": 0
+  },
+  "repeat": {
+    "origin": "http://127.0.0.1:55113",
+    "check": "ready",
+    "file": "repeat.png",
+    "hits": 0,
+    "suppressed": 0
+  },
+  "noisePercent": 0,
+  "discovered": 3,
+  "scenarios": [
+    {
+      "origin": "http://127.0.0.1:55110",
+      "name": "Analytics",
+      "types": [
+        "script"
+      ],
+      "outcome": "blocked",
+      "evidence": {
+        "origin": "http://127.0.0.1:55113",
+        "check": "disabled",
+        "file": "fault-1.png",
+        "hits": 1,
+        "suppressed": 0
+      },
+      "changedPercent": 2.34043
+    },
+    {
+      "origin": "http://127.0.0.1:55111",
+      "name": "Artwork",
+      "types": [
+        "image"
+      ],
+      "outcome": "visual",
+      "evidence": {
+        "origin": "http://127.0.0.1:55113",
+        "check": "ready",
+        "file": "fault-2.png",
+        "hits": 1,
+        "suppressed": 0
+      },
+      "changedPercent": 26.84785
+    },
+    {
+      "origin": "http://127.0.0.1:55112",
+      "name": "Metrics",
+      "types": [
+        "script"
+      ],
+      "outcome": "unchanged",
+      "evidence": {
+        "origin": "http://127.0.0.1:55113",
+        "check": "ready",
+        "file": "fault-3.png",
+        "hits": 1,
+        "suppressed": 0
+      },
+      "changedPercent": 0
+    }
+  ],
+  "status": "regression",
+  "exitCode": 0
+}

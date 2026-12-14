@@ -2,9 +2,11 @@
 
 拔掉一项外部依赖，看看页面哪里坏了。Pullplug 用本机 Chromium 逐个模拟资源请求失败，记录真实拦截次数、截图变化和控件可操作性。无需 API key 或云端账号。
 
+**[在线交互演示（Live Interactive Demo）](https://antares-ethan.github.io/pullplug/)** · [English README](README.md) · [Release 与校验和](https://github.com/antares-ethan/pullplug/releases/tag/v0.1.0)
+
 ## 先跑演示
 
-需要 Node.js 22+ 和本机 Chrome、Edge 或匹配的 Playwright Chromium。在可写目录运行以下命令。
+可以直接在浏览器中打开 **[在线交互演示](https://antares-ethan.github.io/pullplug/)** 体验真实报告，或在本地使用 Node.js 22+ 和本机 Chrome、Edge 或匹配的 Playwright Chromium 在可写目录运行以下命令。
 
 ```sh
 npx --yes https://github.com/antares-ethan/pullplug/releases/download/v0.1.0/pullplug-0.1.0.tgz demo
