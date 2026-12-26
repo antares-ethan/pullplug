@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pullplug"
+  short_description: "Simulate external dependency outages in local Chromium to test web app degradation and control readiness."
+  default_prompt: "Use $pullplug to run a local external-dependency outage check on my web app, inspect report.json and screenshots, and summarize what breaks when third-party origins fail."

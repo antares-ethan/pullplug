@@ -74,6 +74,12 @@ Commit the dev dependency and lockfile. After `npm ci` and starting your test se
 
 The shell propagates exit codes. Review `outage-run/report.json` and screenshots locally before sharing. See [our browser tests](.github/workflows/ci.yml).
 
+## Install as an Agent Skill
+
+```sh
+npx skills add antares-ethan/pullplug --skill pullplug
+```
+
 ## Scope and privacy
 
 - Only run against pages you have permission to test. Loads are real and repeated. Pullplug blocks routed methods other than GET and HEAD on every pass. This can change app behavior. Page scripts, GETs, redirects, hover events and sockets can still cause side effects. Use disposable data and a trusted environment.

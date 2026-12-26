@@ -36,3 +36,9 @@ npx pullplug localhost:3000 --check '#download' --out outage-run --json
 仅测试获授权且允许重复加载的安全页面。工具在浏览器本地拦截，阻止路由捕获到的非 GET/HEAD 方法，可能影响应用行为。脚本、GET 请求、重定向和 WebSocket 仍可能产生副作用。重定向后续请求、同源代理和较晚加载的资源可能漏测。
 
 报告不记录 URL 路径、查询、凭据、Cookie、请求头、请求体或选择器。**来源、截图和命令历史仍可能包含敏感信息**，分享前请检查。
+
+## 作为 Agent Skill 安装
+
+```sh
+npx skills add antares-ethan/pullplug --skill pullplug
+```
